@@ -26,7 +26,7 @@
                 <a href="#perbandingan" class="hover:text-indigo-400 transition">Sel Volta vs Elektrolisis</a>
                 <a href="#aturan" class="hover:text-indigo-400 transition">Aturan Reaksi</a>
                 <a href="#faraday" class="hover:text-indigo-400 transition">Hukum Faraday</a>
-                <a href="#simulasi" class="hover:text-indigo-400 transition">Kalkulator & Kasus</a>
+                <a href="#simulasi" class="hover:text-indigo-400 transition">Kalkulator I & II</a>
             </nav>
         </div>
     </header>
@@ -55,7 +55,6 @@
     <section id="anggota" class="py-12 bg-slate-950/50 border-y border-slate-800/80">
         <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <h2 class="text-2xl font-bold mb-3 text-indigo-300">Daftar Anggota Kelompok 5</h2>
-            <p class="text-slate-400 text-sm mb-8">Berikut adalah nama-nama anggota Kelompok 5:</p>
             
             <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
                 <!-- Anggota 1 -->
@@ -102,7 +101,7 @@
     <section id="perbandingan" class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
         <div class="text-center mb-12">
             <h2 class="text-3xl font-bold mb-3">Sel Volta vs Sel Elektrolisis</h2>
-            <p class="text-slate-400">Kenali perbedaan mendasar antara kedua sel elektrokimia ini.</p>
+            <p class="text-slate-400">Perbedaan mendasar antara kedua sel elektrokimia ini.</p>
         </div>
         <div class="grid md:grid-cols-2 gap-8">
             <!-- Sel Volta -->
@@ -214,82 +213,39 @@
             <div class="bg-slate-800/50 border border-slate-700/60 p-6 rounded-2xl">
                 <h3 class="text-xl font-bold text-indigo-300 mb-3">Hukum Faraday II</h3>
                 <p class="text-sm text-slate-300 mb-4">
-                    "Jika sejumlah arus listrik yang sama dialirkan ke dalam beberapa larutan elektrolit berbeda, massa zat yang mengendap berbanding lurus dengan massa ekivalennya."
+                    "Jika sejumlah arus listrik yang sama dialirkan ke dalam beberapa larutan elektrolit berbeda (seri), massa zat berbanding lurus dengan massa ekivalennya."
                 </p>
                 <div class="bg-slate-900 p-4 rounded-xl text-center border border-slate-700">
                     <span class="text-lg font-mono text-cyan-400">W<sub>1</sub> / e<sub>1</sub> = W<sub>2</sub> / e<sub>2</sub></span>
                 </div>
                 <p class="text-xs text-slate-400 mt-4">
-                    Prinsip ini sangat berguna untuk sel elektrolisis yang disusun secara seri, di mana jumlah muatan listrik (F) bernilai sama di setiap sel.
+                    Digunakan untuk membandingkan dua sel atau lebih yang disusun secara seri.
                 </p>
             </div>
         </div>
     </section>
 
-    <!-- Kalkulator & Studi Kasus Electroplating -->
+    <!-- Kalkulator & Studi Kasus Electroplating (Faraday I & II) -->
     <section id="simulasi" class="py-16 bg-slate-950/60 border-t border-slate-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-12">
-                <h2 class="text-3xl font-bold mb-3">Studi Kasus & Kalkulator Electroplating</h2>
-                <p class="text-slate-400">Simulasi perhitungan massa endapan logam pada proses penyepuhan.</p>
+                <h2 class="text-3xl font-bold mb-3">Kalkulator Interaktif Hukum Faraday I & II</h2>
+                <p class="text-slate-400">Angka pada kolom dibawah dapat diganti.</p>
             </div>
 
             <div class="grid lg:grid-cols-2 gap-8 items-start">
-                <!-- Studi Kasus Deskripsi -->
+                
+                <!-- KALKULATOR FARADAY I (Electroplating) -->
                 <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl shadow-xl">
-                    <h3 class="text-xl font-bold text-cyan-300 mb-4">Studi Kasus: Penyepuhan Sendok Besi dengan Perak (Ag)</h3>
-                    <div class="space-y-4 text-sm text-slate-300">
-                        <p>
-                            Sebuah sendok besi dilapisi dengan perak menggunakan larutan <code class="text-indigo-300">AgNO<sub>3</sub></code> untuk memperindah tampilan sekaligus mencegah korosi.
-                        </p>
-                        <div class="p-4 bg-slate-800/60 rounded-xl space-y-2">
-                            <span class="font-semibold text-white block">Skema Sel Electroplating:</span>
-                            <ul class="list-disc list-inside text-slate-400 space-y-1">
-                                <li><b>Katoda (-)</b>: Sendok besi (tempat reduksi ion Ag<sup>+</sup> menjadi logam Ag).</li>
-                                <li><b>Anoda (+)</b>: Batang perak murni (mengalami oksidasi).</li>
-                                <li><b>Elektrolit</b>: Larutan perak nitrat (<code class="text-xs">AgNO<sub>3</sub></code>).</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
-<!-- Simulasi / Kalkulator & Studi Kasus Electroplating -->
-    <section id="simulasi" class="py-16 bg-slate-950/60 border-t border-slate-800">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-12">
-                <h2 class="text-3xl font-bold mb-3">Studi Kasus & Kalkulator Electroplating</h2>
-                <p class="text-slate-400">Simulasi perhitungan massa endapan logam pada proses penyepuhan (Electroplating).</p>
-            </div>
-
-            <div class="grid lg:grid-cols-2 gap-8 items-start">
-                <!-- Studi Kasus Deskripsi -->
-                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl shadow-xl">
-                    <h3 class="text-xl font-bold text-cyan-300 mb-4">Studi Kasus: Penyepuhan Sendok Besi dengan Perak (Ag)</h3>
-                    <div class="space-y-4 text-sm text-slate-300">
-                        <p>
-                            Sebuah sendok besi akan dilapisi (disepuh) dengan perak menggunakan larutan <code class="text-indigo-300">AgNO<sub>3</sub></code> dan arus searah. Proses ini bertujuan untuk memperindah tampilan sekaligus mencegah korosi.
-                        </p>
-                        <div class="p-4 bg-slate-800/60 rounded-xl space-y-2">
-                            <span class="font-semibold text-white block">Skema Sel Electroplating:</span>
-                            <ul class="list-disc list-inside text-slate-400 space-y-1">
-                                <li><b>Katoda (-)</b>: Sendok besi yang akan disepuh (tempat terjadinya reduksi ion Ag<sup>+</sup> menjadi logam Ag).</li>
-                                <li><b>Anoda (+)</b>: Batang perak murni (Ag) yang bertindak sebagai sumber ion perak dan mengalami oksidasi.</li>
-                                <li><b>Elektrolit</b>: Larutan perak nitrat (<code class="text-xs">AgNO<sub>3</sub></code>).</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Kalkulator Interaktif -->
-                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl shadow-xl">
-                    <h3 class="text-xl font-bold text-indigo-400 mb-4">Kalkulator Massa Endapan (Hukum Faraday I)</h3>
+                    <h3 class="text-xl font-bold text-indigo-400 mb-2">1. Kalkulator Hukum Faraday I</h3>
+                    <p class="text-xs text-slate-400 mb-4">Digunakan untuk kasus penyepuhan (Electroplating) tunggal.</p>
                     <div class="space-y-4 text-sm">
                         <div>
                             <label class="block text-slate-400 mb-1">Massa Atom Relatif (Ar Logam)</label>
                             <input type="number" id="ar" value="108" class="w-full bg-slate-800 border border-slate-700 rounded-lg p-2.5 text-white focus:outline-none focus:border-indigo-500">
                         </div>
                         <div>
-                            <label class="block text-slate-400 mb-1">Valensi Ion (Perubahan Bilox / n)</label>
+                            <label class="block text-slate-400 mb-1">Valensi Ion (n)</label>
                             <input type="number" id="valensi" value="1" class="w-full bg-slate-800 border border-slate-700 rounded-lg p-2.5 text-white focus:outline-none focus:border-indigo-500">
                         </div>
                         <div>
@@ -300,35 +256,80 @@
                             <label class="block text-slate-400 mb-1">Waktu (Menit)</label>
                             <input type="number" id="minutes" value="30" class="w-full bg-slate-800 border border-slate-700 rounded-lg p-2.5 text-white focus:outline-none focus:border-indigo-500">
                         </div>
-                        <button onclick="hitungFaraday()" class="w-full bg-indigo-600 hover:bg-indigo-500 text-white font-medium py-3 rounded-xl transition shadow-lg">Hitung Massa Endapan</button>
+                        <button type="button" onclick="hitungFaraday1()" class="w-full bg-indigo-600 hover:bg-indigo-500 text-white font-medium py-3 rounded-xl transition shadow-lg cursor-pointer">Hitung Massa Endapan (W)</button>
                         
-                        <div id="result" class="mt-4 p-4 bg-slate-800/80 border border-slate-700 rounded-xl text-center hidden">
-                            <span class="text-slate-400 text-xs block">Massa Logam yang Mengendap (W):</span>
-                            <span id="resultValue" class="text-xl font-bold text-cyan-400">0 gram</span>
+                        <!-- Hasil Faraday I -->
+                        <div id="result1" class="mt-4 p-4 bg-slate-800/90 border border-indigo-500/50 rounded-xl text-center hidden">
+                            <span class="text-slate-400 text-xs block mb-1">Massa Logam Mengendap (W):</span>
+                            <span id="resultValue1" class="text-xl font-bold text-cyan-400">0 gram</span>
                         </div>
                     </div>
                 </div>
+
+                <!-- KALKULATOR FARADAY II (Rangkaian Seri) -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl shadow-xl">
+                    <h3 class="text-xl font-bold text-cyan-400 mb-2">2. Kalkulator Hukum Faraday II</h3>
+                    <p class="text-xs text-slate-400 mb-4">Perbandingan dua sel elektrolisis seri (Mencari W2).</p>
+                    <div class="space-y-4 text-sm">
+                        <div class="grid grid-cols-2 gap-3 p-3 bg-slate-800/40 rounded-xl border border-slate-800">
+                            <div>
+                                <label class="block text-slate-400 text-xs mb-1">Ar Sel 1</label>
+                                <input type="number" id="ar1" value="63.5" class="w-full bg-slate-800 border border-slate-700 rounded-lg p-2 text-white text-xs">
+                            </div>
+                            <div>
+                                <label class="block text-slate-400 text-xs mb-1">Valensi Sel 1 (n₁)</label>
+                                <input type="number" id="valensi1" value="2" class="w-full bg-slate-800 border border-slate-700 rounded-lg p-2 text-white text-xs">
+                            </div>
+                            <div class="col-span-2">
+                                <label class="block text-slate-400 text-xs mb-1">Massa Endapan Sel 1 (W₁ gram)</label>
+                                <input type="number" id="w1" value="3.175" class="w-full bg-slate-800 border border-slate-700 rounded-lg p-2 text-white text-xs">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-2 gap-3 p-3 bg-slate-800/40 rounded-xl border border-slate-800">
+                            <div>
+                                <label class="block text-slate-400 text-xs mb-1">Ar Sel 2 (Yang Dicari)</label>
+                                <input type="number" id="ar2" value="56" class="w-full bg-slate-800 border border-slate-700 rounded-lg p-2 text-white text-xs">
+                            </div>
+                            <div>
+                                <label class="block text-slate-400 text-xs mb-1">Valensi Sel 2 (n₂)</label>
+                                <input type="number" id="valensi2" value="2" class="w-full bg-slate-800 border border-slate-700 rounded-lg p-2 text-white text-xs">
+                            </div>
+                        </div>
+
+                        <button type="button" onclick="hitungFaraday2()" class="w-full bg-cyan-600 hover:bg-cyan-500 text-white font-medium py-3 rounded-xl transition shadow-lg cursor-pointer">Hitung Massa Sel 2 (W₂)</button>
+                        
+                        <!-- Hasil Faraday II -->
+                        <div id="result2" class="mt-4 p-4 bg-slate-800/90 border border-cyan-500/50 rounded-xl text-center hidden">
+                            <span class="text-slate-400 text-xs block mb-1">Massa Logam Sel 2 (W₂):</span>
+                            <span id="resultValue2" class="text-xl font-bold text-cyan-400">0 gram</span>
+                        </div>
+                    </div>
+                </div>
+
             </div>
         </div>
     </section>
 
     <!-- Footer -->
     <footer class="bg-slate-900 border-t border-slate-800 py-8 text-center text-sm text-slate-500 mt-auto">
-        <div class="max-w-7xl mx-auto px-4">
-            <p>Materi Presentasi Kelompok 5 &bull; want to order a website? inbox @zziizieeee &copy; 2026</p>
+        <div class="max-w-7xl mx-auto px-4 space-y-2">
+            <p>Materi Presentasi Kelompok 5 &bull; Sel Elektrolisis dan Hukum Faraday &copy; 2026</p>
+            <p class="text-xs text-indigo-400 font-medium">Made By Hirzi🤙🏻</p>
         </div>
     </footer>
 
-    <!-- JavaScript untuk Kalkulator -->
+    <!-- JavaScript untuk Kedua Kalkulator -->
     <script>
-        function hitungFaraday() {
+        // Fungsi Kalkulator Hukum Faraday I
+        function hitungFaraday1() {
             const ar = parseFloat(document.getElementById('ar').value);
             const valensi = parseFloat(document.getElementById('valensi').value);
             const current = parseFloat(document.getElementById('current').value);
             const minutes = parseFloat(document.getElementById('minutes').value);
 
             if (isNaN(ar) || isNaN(valensi) || isNaN(current) || isNaN(minutes) || valensi === 0) {
-                alert("Mohon masukkan angka yang valid dan pastikan valensi bukan nol.");
+                alert("Mohon masukkan angka yang valid pada Kalkulator 1.");
                 return;
             }
 
@@ -336,12 +337,79 @@
             const e = ar / valensi;
             const w = (e * current * timeInSeconds) / 96500;
 
-            const resultDiv = document.getElementById('result');
-            const resultValue = document.getElementById('resultValue');
+            const resultDiv = document.getElementById('result1');
+            const resultValue = document.getElementById('resultValue1');
             
             resultValue.textContent = w.toFixed(4) + " gram";
             resultDiv.classList.remove('hidden');
         }
+
+        // Fungsi Kalkulator Hukum Faraday II
+        function hitungFaraday2() {
+            const ar1 = parseFloat(document.getElementById('ar1').value);
+            const valensi1 = parseFloat(document.getElementById('valensi1').value);
+            const w1 = parseFloat(document.getElementById('w1').value);
+            const ar2 = parseFloat(document.getElementById('ar2').value);
+            const valensi2 = parseFloat(document.getElementById('valensi2').value);
+
+            if (isNaN(ar1) || isNaN(valensi1) || isNaN(w1) || isNaN(ar2) || isNaN(valensi2) || valensi1 === 0 || valensi2 === 0) {
+                alert("Mohon masukkan angka yang valid pada Kalkulator 2.");
+                return;
+            }
+
+            const e1 = ar1 / valensi1;
+            const e2 = ar2 / valensi2;
+            const w2 = w1 * (e2 / e1);
+
+            const resultDiv = document.getElementById('result2');
+            const resultValue = document.getElementById('resultValue2');
+            
+            resultValue.textContent = w2.toFixed(4) + " gram";
+            resultDiv.classList.remove('hidden');
+        }
     </script>
+    
+        <!-- PEMUTAR MUSIK MENGAMBANG (DAPAT DIHIPNYIKAN) -->
+    <div id="music-player-container" class="fixed bottom-6 right-0 z-50 flex items-center transition-transform duration-500 ease-in-out translate-x-[90%]">
+        
+        <!-- Tombol Toggle (Untuk narik keluar/masuk) -->
+        <button onclick="toggleMusicPlayer()" class="bg-slate-800 text-indigo-400 p-3 rounded-l-2xl border-y border-l border-slate-700 shadow-xl hover:bg-slate-700 transition cursor-pointer" title="Buka/Tutup Musik">
+            <svg id="music-icon" xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                <path d="M18 3a1 1 0 00-1.196-.98l-10 2A1 1 0 006 5v9.114A4.369 4.369 0 005 14c-1.657 0-3 .895-3 2s1.343 2 3 2 3-.895 3-2V7.536l8-1.6V12a4.37 4.37 0 00-1 1.114C13.343 14 12 14.895 12 16s1.343 2 3 2 3-.895 3-2V3z" />
+            </svg>
+        </button>
+
+        <!-- Container Audio -->
+        <div class="bg-slate-800/95 backdrop-blur-md p-2 rounded-l-none rounded-r-none border-y border-r border-slate-700 shadow-2xl flex items-center w-[220px]">
+            <audio controls loop class="h-8 w-full text-sm outline-none">
+                <!-- Pastikan file 'musik.mp3' ada di folder yang sama -->
+                <source src="/file/Ladyfingers.mp3" type="audio/mpeg">
+                Browser Anda tidak mendukung audio.
+            </audio>
+        </div>
+    </div>
+
+    <!-- Script Tambahan Khusus untuk Toggle Musik -->
+    <script>
+        let isMusicPlayerOpen = false;
+        function toggleMusicPlayer() {
+            const container = document.getElementById('music-player-container');
+            const icon = document.getElementById('music-icon');
+            
+            if (isMusicPlayerOpen) {
+                // Sembunyikan (Geser ke kanan)
+                container.classList.add('translate-x-[90%]');
+                container.classList.remove('translate-x-0');
+                icon.classList.remove('text-cyan-400'); // Ganti warna icon jadi biasa
+            } else {
+                // Tampilkan (Tarik keluar)
+                container.classList.remove('translate-x-[90%]');
+                container.classList.add('translate-x-0');
+                icon.classList.add('text-cyan-400'); // Ganti warna icon jadi menyala
+            }
+            isMusicPlayerOpen = !isMusicPlayerOpen;
+        }
+    </script>
+    
 </body>
 </html>
