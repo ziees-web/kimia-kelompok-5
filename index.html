@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sel Elektrolisis dan Hukum Faraday - Kelompok 5</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-900 text-slate-100 min-h-screen flex flex-col">
+
+    <!-- Header / Navbar -->
+    <header class="bg-slate-900/80 backdrop-blur-md sticky top-0 z-50 border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <div class="bg-indigo-600 text-white p-2 rounded-lg font-bold text-lg">⚡</div>
+                <span class="text-xl font-bold bg-gradient-to-r from-indigo-400 to-cyan-400 bg-clip-text text-transparent">Kelompok 5</span>
+            </div>
+            <nav class="hidden md:flex space-x-6 text-sm font-medium">
+                <a href="#home" class="hover:text-indigo-400 transition">Beranda</a>
+                <a href="#anggota" class="hover:text-indigo-400 transition">Anggota</a>
+                <a href="#perbandingan" class="hover:text-indigo-400 transition">Sel Volta vs Elektrolisis</a>
+                <a href="#aturan" class="hover:text-indigo-400 transition">Aturan Reaksi</a>
+                <a href="#faraday" class="hover:text-indigo-400 transition">Hukum Faraday</a>
+                <a href="#simulasi" class="hover:text-indigo-400 transition">Kalkulator & Kasus</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative overflow-hidden py-20 lg:py-28 bg-gradient-to-b from-slate-900 via-indigo-950/30 to-slate-900 text-center">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <span class="inline-block bg-indigo-500/10 text-indigo-400 text-xs font-semibold px-3 py-1 rounded-full uppercase tracking-wider mb-4 border border-indigo-500/20">Presentasi Kimia Kelas XI Semester 2</span>
+            
+            <!-- Judul Materi Utama -->
+            <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight mb-4 uppercase">
+                Sel Elektrolisis dan Hukum Faraday
+            </h1>
+            
+            <p class="max-w-2xl mx-auto text-lg text-slate-400 mb-8">
+                Penggunaan energi listrik untuk mendorong reaksi redoks tidak spontan serta perhitungan kuantitatif pengendapan logam.
+            </p>
+            <div class="flex justify-center gap-4">
+                <a href="#anggota" class="bg-indigo-600 hover:bg-indigo-500 text-white font-medium px-6 py-3 rounded-xl shadow-lg transition">Lihat Anggota Kelompok</a>
+                <a href="#simulasi" class="bg-slate-800 hover:bg-slate-700 text-slate-300 font-medium px-6 py-3 rounded-xl border border-slate-700 transition">Buka Kalkulator</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Anggota Kelompok 5 -->
+    <section id="anggota" class="py-12 bg-slate-950/50 border-y border-slate-800/80">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-2xl font-bold mb-3 text-indigo-300">Daftar Anggota Kelompok 5</h2>
+          
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+                <!-- Anggota 1 -->
+                <div class="bg-slate-900 border border-slate-800 p-4 rounded-xl shadow-md">
+                    <div class="w-10 h-10 bg-indigo-600/20 text-indigo-400 rounded-full flex items-center justify-center font-bold mx-auto mb-2">1</div>
+                    <h3 class="font-semibold text-white">Adhellya Rasya</h3></h3>
+                    <p class="text-xs text-slate-400">Absen 1</p>
+                </div>
+                <!-- Anggota 2 -->
+                <div class="bg-slate-900 border border-slate-800 p-4 rounded-xl shadow-md">
+                    <div class="w-10 h-10 bg-indigo-600/20 text-indigo-400 rounded-full flex items-center justify-center font-bold mx-auto mb-2">2</div>
+                    <h3 class="font-semibold text-white">Dwinda Anugrah Putri</h3>
+                    <p class="text-xs text-slate-400">Absen 5</p>
+                </div>
+                <!-- Anggota 3 -->
+                <div class="bg-slate-900 border border-slate-800 p-4 rounded-xl shadow-md">
+                    <div class="w-10 h-10 bg-indigo-600/20 text-indigo-400 rounded-full flex items-center justify-center font-bold mx-auto mb-2">3</div>
+                    <h3 class="font-semibold text-white">Hirzi Khairan Delano</h3>
+                    <p class="text-xs text-slate-400">Absen 10</p>
+                </div>
+                <!-- Anggota 4 -->
+                <div class="bg-slate-900 border border-slate-800 p-4 rounded-xl shadow-md">
+                    <div class="w-10 h-10 bg-indigo-600/20 text-indigo-400 rounded-full flex items-center justify-center font-bold mx-auto mb-2">4</div>
+                    <h3 class="font-semibold text-white">M. Dimaz Herlanda Melvino</h3>
+                    <p class="text-xs text-slate-400">Absen 16</p>
+                </div>
+                <!-- Anggota 5 -->
+                <div class="bg-slate-900 border border-slate-800 p-4 rounded-xl shadow-md">
+                    <div class="w-10 h-10 bg-indigo-600/20 text-indigo-400 rounded-full flex items-center justify-center font-bold mx-auto mb-2">5</div>
+                    <h3 class="font-semibold text-white">Nyimas Regita Cahyani Putri</h3>
+                    <p class="text-xs text-slate-400">Absen 22</p>
+                </div>
+                <!-- Anggota 6 -->
+                <div class="bg-slate-900 border border-slate-800 p-4 rounded-xl shadow-md">
+                    <div class="w-10 h-10 bg-indigo-600/20 text-indigo-400 rounded-full flex items-center justify-center font-bold mx-auto mb-2">6</div>
+                    <h3 class="font-semibold text-white">Rizkia Meilia Sari</h3>
+                    <p class="text-xs text-slate-400">Absen 25</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Perbandingan Sel Volta vs Elektrolisis -->
+    <section id="perbandingan" class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-bold mb-3">Sel Volta vs Sel Elektrolisis</h2>
+            <p class="text-slate-400">Perbedaan mendasar antara kedua sel elektrokimia ini.</p>
+        </div>
+        <div class="grid md:grid-cols-2 gap-8">
+            <!-- Sel Volta -->
+            <div class="bg-slate-800/50 border border-slate-700/60 p-6 rounded-2xl shadow-xl">
+                <div class="flex items-center space-x-3 mb-4">
+                    <div class="bg-cyan-500/10 text-cyan-400 p-3 rounded-xl">🔋</div>
+                    <h3 class="text-xl font-bold text-cyan-300">Sel Volta (Galvani)</h3>
+                </div>
+                <ul class="space-y-3 text-slate-300 text-sm">
+                    <li class="flex items-start">✅ <span class="ml-2">Perubahan Energi: Reaksi Kimia &rarr; Energi Listrik.</span></li>
+                    <li class="flex items-start">✅ <span class="ml-2">Sifat Reaksi: Spontan (E<sup>o</sup> sel bernilai positif).</span></li>
+                    <li class="flex items-start">✅ <span class="ml-2">Katoda (Kutub Positif [+]): Tempat terjadinya reaksi reduksi.</span></li>
+                    <li class="flex items-start">✅ <span class="ml-2">Anoda (Kutub Negatif [-]): Tempat terjadinya reaksi oksidasi.</span></li>
+                </ul>
+            </div>
+            <!-- Sel Elektrolisis -->
+            <div class="bg-slate-800/50 border border-slate-700/60 p-6 rounded-2xl shadow-xl">
+                <div class="flex items-center space-x-3 mb-4">
+                    <div class="bg-indigo-500/10 text-indigo-400 p-3 rounded-xl">⚡</div>
+                    <h3 class="text-xl font-bold text-indigo-300">Sel Elektrolisis</h3>
+                </div>
+                <ul class="space-y-3 text-slate-300 text-sm">
+                    <li class="flex items-start">✅ <span class="ml-2">Perubahan Energi: Energi Listrik &rarr; Reaksi Kimia.</span></li>
+                    <li class="flex items-start">✅ <span class="ml-2">Sifat Reaksi: Tidak Spontan (Membutuhkan arus dari luar/baterai).</span></li>
+                    <li class="flex items-start">✅ <span class="ml-2">Katoda (Kutub Negatif [-]): Tempat terjadinya reaksi reduksi.</span></li>
+                    <li class="flex items-start">✅ <span class="ml-2">Anoda (Kutub Positif [+]): Tempat terjadinya reaksi oksidasi.</span></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Aturan Reaksi di Katoda dan Anoda -->
+    <section id="aturan" class="py-16 bg-slate-950/40 border-y border-slate-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold mb-3">Aturan Reaksi Elektroda</h2>
+                <p class="text-slate-400">Ketentuan spesifik untuk sistem lelehan (leburan) versus larutan.</p>
+            </div>
+            <div class="grid lg:grid-cols-2 gap-8">
+                <!-- Katoda (Reduksi) -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl shadow-lg">
+                    <h3 class="text-xl font-semibold text-indigo-400 mb-4 flex items-center">
+                        <span class="bg-indigo-500/20 p-2 rounded-lg mr-3 text-sm">Katoda (-)</span> Reaksi Reduksi
+                    </h3>
+                    <div class="space-y-4 text-sm text-slate-300">
+                        <div class="p-4 bg-slate-800/60 rounded-xl">
+                            <strong class="text-white block mb-1">1. Sistem Lelehan / Leburan (Tanpa Air):</strong>
+                            Kation logam langsung direduksi menjadi endapan logamnya.<br>
+                            <code class="text-indigo-300 mt-1 block">L<sup>n+</sup> + n e<sup>-</sup> &rarr; L</code>
+                        </div>
+                        <div class="p-4 bg-slate-800/60 rounded-xl">
+                            <strong class="text-white block mb-1">2. Sistem Larutan (Berair / H<sub>2</sub>O):</strong>
+                            <ul class="list-disc list-inside space-y-1 text-slate-400 mt-2">
+                                <li>Ion Golongan IA, IIA, Al, Mn &rarr; H<sub>2</sub>O yang direduksi: <br><code class="text-xs text-indigo-300">2H<sub>2</sub>O + 2e<sup>-</sup> &rarr; H<sub>2</sub> + 2OH<sup>-</sup></code></li>
+                                <li>Ion logam lain (Cu, Ag, Au, Ni, dll) &rarr; Logam bersangkutan yang direduksi.</li>
+                                <li>Ion H<sup>+</sup> (Asam) &rarr; direduksi menjadi <code class="text-xs text-indigo-300">2H<sup>+</sup> + 2e<sup>-</sup> &rarr; H<sub>2</sub></code></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Anoda (Oksidasi) -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl shadow-lg">
+                    <h3 class="text-xl font-semibold text-cyan-400 mb-4 flex items-center">
+                        <span class="bg-cyan-500/20 p-2 rounded-lg mr-3 text-sm">Anoda (+)</span> Reaksi Oksidasi
+                    </h3>
+                    <div class="space-y-4 text-sm text-slate-300">
+                        <div class="p-4 bg-slate-800/60 rounded-xl">
+                            <strong class="text-white block mb-1">1. Berdasarkan Jenis Elektroda:</strong>
+                            Jika elektroda aktif (selain Pt, C, Au seperti Cu atau Zn), elektroda itu sendiri yang mengalami oksidasi.<br>
+                            <code class="text-cyan-300 mt-1 block">L &rarr; L<sup>n+</sup> + n e<sup>-</sup></code>
+                        </div>
+                        <div class="p-4 bg-slate-800/60 rounded-xl">
+                            <strong class="text-white block mb-1">2. Jika Elektroda Inert (Pt, C, Au):</strong>
+                            <ul class="list-disc list-inside space-y-1 text-slate-400 mt-2">
+                                <li>Sisa asam beroksigen (SO<sub>4</sub><sup>2-</sup>, NO<sub>3</sub><sup>-</sup>) &rarr; H<sub>2</sub>O dioksidasi: <br><code class="text-xs text-cyan-300">2H<sub>2</sub>O &rarr; O<sub>2</sub> + 4H<sup>+</sup> + 4e<sup>-</sup></code></li>
+                                <li>Larutan bersifat basa (ion OH<sup>-</sup>) &rarr; dioksidasi menghasilkan O<sub>2</sub> dan H<sub>2</sub>O.</li>
+                                <li>Ion Halida (Cl<sup>-</sup>, Br<sup>-</sup>, I<sup>-</sup>) &rarr; dioksidasi menjadi gas halogennya.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hukum Faraday I & II -->
+    <section id="faraday" class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-bold mb-3">Kuantitatif: Hukum Faraday I & II</h2>
+            <p class="text-slate-400">Hubungan antara arus listrik, waktu, dan massa zat yang dihasilkan di elektroda.</p>
+        </div>
+        <div class="grid md:grid-cols-2 gap-8">
+            <div class="bg-slate-800/50 border border-slate-700/60 p-6 rounded-2xl">
+                <h3 class="text-xl font-bold text-indigo-300 mb-3">Hukum Faraday I</h3>
+                <p class="text-sm text-slate-300 mb-4">
+                    "Massa zat yang mengendap pada elektroda berbanding lurus dengan muatan listrik yang melewati larutan."
+                </p>
+                <div class="bg-slate-900 p-4 rounded-xl text-center border border-slate-700">
+                    <span class="text-lg font-mono text-cyan-400">W = (e × i × t) / 96500</span>
+                </div>
+                <ul class="text-xs text-slate-400 space-y-1 mt-4">
+                    <li><b>W</b> = Massa zat yang mengendap (gram)</li>
+                    <li><b>e</b> = Massa ekivalen (Ar / Valensi)</li>
+                    <li><b>i</b> = Kuat arus listrik (Ampere)</li>
+                    <li><b>t</b> = Waktu (detik)</li>
+                </ul>
+            </div>
+            <div class="bg-slate-800/50 border border-slate-700/60 p-6 rounded-2xl">
+                <h3 class="text-xl font-bold text-indigo-300 mb-3">Hukum Faraday II</h3>
+                <p class="text-sm text-slate-300 mb-4">
+                    "Jika sejumlah arus listrik yang sama dialirkan ke dalam beberapa larutan elektrolit berbeda, massa zat yang mengendap berbanding lurus dengan massa ekivalennya."
+                </p>
+                <div class="bg-slate-900 p-4 rounded-xl text-center border border-slate-700">
+                    <span class="text-lg font-mono text-cyan-400">W<sub>1</sub> / e<sub>1</sub> = W<sub>2</sub> / e<sub>2</sub></span>
+                </div>
+                <p class="text-xs text-slate-400 mt-4">
+                    Prinsip ini sangat berguna untuk sel elektrolisis yang disusun secara seri, di mana jumlah muatan listrik bernilai sama di setiap sel.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kalkulator & Studi Kasus Electroplating -->
+    <section id="simulasi" class="py-16 bg-slate-950/60 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold mb-3">Studi Kasus & Kalkulator Electroplating</h2>
+                <p class="text-slate-400">Simulasi perhitungan massa endapan logam pada proses penyepuhan.</p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-8 items-start">
+                <!-- Studi Kasus Deskripsi -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl shadow-xl">
+                    <h3 class="text-xl font-bold text-cyan-300 mb-4">Studi Kasus: Penyepuhan Sendok Besi dengan Perak (Ag)</h3>
+                    <div class="space-y-4 text-sm text-slate-300">
+                        <p>
+                            Sebuah sendok besi dilapisi dengan perak menggunakan larutan <code class="text-indigo-300">AgNO<sub>3</sub></code> untuk memperindah tampilan sekaligus mencegah korosi.
+                        </p>
+                        <div class="p-4 bg-slate-800/60 rounded-xl space-y-2">
+                            <span class="font-semibold text-white block">Skema Sel Electroplating:</span>
+                            <ul class="list-disc list-inside text-slate-400 space-y-1">
+                                <li><b>Katoda (-)</b>: Sendok besi (tempat reduksi ion Ag<sup>+</sup> menjadi logam Ag).</li>
+                                <li><b>Anoda (+)</b>: Batang perak murni (mengalami oksidasi).</li>
+                                <li><b>Elektrolit</b>: Larutan perak nitrat (<code class="text-xs">AgNO<sub>3</sub></code>).</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kalkulator Interaktif -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl shadow-xl">
+                    <h3 class="text-xl font-bold text-indigo-400 mb-4">Kalkulator Massa Endapan (Hukum Faraday I)</h3>
+                    <div class="space-y-4 text-sm">
+                        <div>
+                            <label class="block text-slate-400 mb-1">Massa Atom Relatif (Ar Logam)</label>
+                            <input type="number" id="ar" value="108" class="w-full bg-slate-800 border border-slate-700 rounded-lg p-2.5 text-white focus:outline-none focus:border-indigo-500">
+                        </div>
+                        <div>
+                            <label class="block text-slate-400 mb-1">Valensi Ion (n)</label>
+                            <input type="number" id="valensi" value="1" class="w-full bg-slate-800 border border-slate-700 rounded-lg p-2.5 text-white focus:outline-none focus:border-indigo-500">
+                        </div>
+                        <div>
+                            <label class="block text-slate-400 mb-1">Kuat Arus (Ampere / i)</label>
+                            <input type="number" id="current" value="5" class="w-full bg-slate-800 border border-slate-700 rounded-lg p-2.5 text-white focus:outline-none focus:border-indigo-500">
+                        </div>
+                        <div>
+                            <label class="block text-slate-400 mb-1">Waktu (Menit)</label>
+                            <input type="number" id="minutes" value="30" class="w-full bg-slate-800 border border-slate-700 rounded-lg p-2.5 text-white focus:outline-none focus:border-indigo-500">
+                        </div>
+                        <button onclick="hitungFaraday()" class="w-full bg-indigo-600 hover:bg-indigo-500 text-white font-medium py-3 rounded-xl transition shadow-lg">Hitung Massa Endapan</button>
+                        
+                        <div id="result" class="mt-4 p-4 bg-slate-800/80 border border-slate-700 rounded-xl text-center hidden">
+                            <span class="text-slate-400 text-xs block">Massa Logam yang Mengendap (W):</span>
+                            <span id="resultValue" class="text-xl font-bold text-cyan-400">0 gram</span>
+                        </div>
+                    </div>
+      
